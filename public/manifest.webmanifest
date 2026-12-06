@@ -1,0 +1,10 @@
+{
+  "name": "Meridian Shop — Grocery Ordering App",
+  "short_name": "Meridian Shop",
+  "description": "Android ordering app for local grocery shop owners connected to regional wholesalers and warehouses.",
+  "start_url": "/?view=android-app&fullscreen=1",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F766E",
+  "orientation": "portrait"
+}
